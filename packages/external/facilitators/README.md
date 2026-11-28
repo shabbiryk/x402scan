@@ -120,6 +120,7 @@ This package includes pre-configured integrations for the following X402 facilit
 | **Meridian**         | BASE          | No        | No                           |
 | **Openmid**          | BASE          | No        | No                           |
 | **Primer**           | BASE          | No        | No                           |
+| **ReaperFacilitator** | BASE | ✅ Yes | No |
 
 ### Import Individual Facilitators
 
